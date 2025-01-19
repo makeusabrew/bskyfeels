@@ -18,12 +18,12 @@ export function ThemeMenu({ onThemeChange, currentTheme }: ThemeMenuProps) {
         onClick={() => setIsOpen(!isOpen)}
         className="px-3 py-1.5 text-sm rounded-md bg-black/20 backdrop-blur-sm text-white/80 hover:bg-white/20 transition-all"
       >
-        Change theme
+        Theme: {waveThemes[currentTheme].name}
       </button>
 
       {isOpen && (
         <div className="absolute top-12 right-0 bg-black/50 backdrop-blur-lg rounded-lg p-2 shadow-xl">
-          <div className="grid grid-cols-2 gap-2 w-48">
+          <div className="grid grid-cols-3 gap-1 w-64">
             {Object.entries(waveThemes).map(([key, theme]) => (
               <button
                 key={key}

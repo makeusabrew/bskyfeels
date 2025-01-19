@@ -75,4 +75,19 @@ export interface WaveTheme {
   negative: string
 }
 
-export type WaveThemeName = 'classic' | 'purple-dream' | 'sunset' | 'ocean' | 'forest' | 'midnight' | 'aurora' | 'candy'
+export type WaveThemeName =
+  | 'classic'
+  | 'purple-dream'
+  | 'sunset'
+  | 'ocean'
+  | 'forest'
+  | 'midnight'
+  | 'aurora'
+  | 'candy'
+  | 'unicorn'
+  | 'bubblegum'
+  | 'galaxy'
+  | 'neon'
+  | 'cotton-candy'
+  | 'lemonade'
+  | 'disco-fever'
