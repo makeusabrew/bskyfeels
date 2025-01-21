@@ -26,6 +26,7 @@ export interface EmojiParticle extends BaseParticle {
     scale: number
     rotate: number
     opacity: number
+    isSpecial?: boolean
   }
   post: {
     authorId: string

@@ -96,10 +96,13 @@ export class MoodEngine {
     ) {
       this.moodCalculator.incrementPostCount()
       const text = event.commit.record.text
+      
+      if (text.toLowerCase().includes('bskyfeels')) {
+        this.emojiParticles?.addParticle('🚀', 0, event.did, event.commit?.rkey || '', true)
+      }
+      
       const emojisFound = this.extractEmojis(text)
-
       if (emojisFound.length > 0) {
-        // Process each emoji found in the post
         emojisFound.forEach((foundEmoji) => {
           const emojiData = emojis.find(([emoji]) => emoji === foundEmoji)
           if (emojiData) {
