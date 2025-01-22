@@ -206,4 +206,51 @@ export const emojis: [string, number][] = [
   ['🎉', 0.9], // Party
   ['✅', 0.6], // Check mark
   ['❌', -0.6], // Cross mark
+  // Transportation and Movement (often used for progress/success)
+  ['🚀', 0.8], // Rocket (progress/success)
+  ['✈️', 0.5], // Airplane (adventure/journey)
+  ['🛫', 0.6], // Takeoff (new beginnings)
+  ['🛬', 0.4], // Landing (completion)
+  // Symbols and Shapes
+  ['⚡', 0.6], // Lightning bolt (energy/power)
+  ['💡', 0.7], // Light bulb (ideas/insight)
+  ['🎯', 0.8], // Direct hit (accuracy/success)
+  ['💎', 0.7], // Gem (value/precious)
+  ['🎨', 0.6], // Art (creativity)
+  ['🎭', 0.4], // Performing arts (expression)
+  ['🎪', 0.6], // Circus tent (fun/entertainment)
+  ['🎰', 0.3], // Slot machine (chance)
+  ['🎲', 0.2], // Game die (playful/chance)
+  // Warning/Danger Symbols
+  ['⚠️', -0.5], // Warning
+  ['🚫', -0.7], // Prohibited
+  ['⛔', -0.7], // No entry
+  ['🚨', -0.6], // Emergency light
+  // Success/Completion Symbols
+  ['🏆', 0.9], // Trophy
+  ['🎖️', 0.8], // Military medal
+  ['🏅', 0.8], // Sports medal
+  ['🎗️', 0.6], // Reminder ribbon
+  // Growth and Nature Symbols
+  ['🌱', 0.7], // Seedling (growth/potential)
+  ['🌿', 0.6], // Herb (natural/fresh)
+  ['🍀', 0.8], // Four leaf clover (luck)
+  ['🌺', 0.7], // Flower (beauty)
+  // Music and Art
+  ['🎵', 0.6], // Musical note
+  ['🎶', 0.7], // Musical notes
+  ['🎼', 0.5], // Musical score
+  // Time and Progress
+  ['⏳', 0.0], // Hourglass (neutral/waiting)
+  ['⌛', 0.0], // Hourglass done
+  ['⏰', -0.2], // Alarm clock (urgency)
+  // Communication
+  ['📢', 0.4], // Loudspeaker
+  ['💭', 0.3], // Thought bubble
+  ['💬', 0.2], // Speech bubble
+  // Strength and Success
+  ['💪', 0.7], // Flexed biceps
+  ['🎯', 0.8], // Direct hit
+  ['🔑', 0.6], // Key (solution)
+  ['🛡️', 0.5], // Shield (protection)
 ]

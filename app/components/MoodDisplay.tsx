@@ -41,7 +41,8 @@ export default function MoodDisplay({ mood }: MoodDisplayProps) {
             ease: 'easeInOut',
           }}
         >
-          {mood.description}
+          {/* {mood.description} */}
+          {/* &hellip; */}
         </motion.h2>
       </div>
     </div>

@@ -3,8 +3,8 @@ import './globals.css'
 import Script from 'next/script'
 
 export const metadata: Metadata = {
-  title: 'Bluesky Feels',
-  description: 'Bluesky is feeling...',
+  title: 'Bluesky feels...',
+  description: 'Real-time emoji-driven Bluesky sentiment analysis',
 }
 
 export default function RootLayout({

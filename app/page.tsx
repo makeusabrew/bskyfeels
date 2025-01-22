@@ -88,7 +88,7 @@ export default function BlueSkyMood() {
       <ThemeMenu currentTheme={currentTheme} onThemeChange={handleThemeChange} />
 
       {/* Attribution */}
-      <div className="fixed top-4 left-4 z-50 flex items-center gap-4">
+      <div className="fixed top-4 left-4 z-50 flex flex-col md:flex-row md:items-center items-start gap-4">
         <a
           href="https://bsky.app/profile/makeusabrew.bsky.social"
           target="_blank"
@@ -104,6 +104,17 @@ export default function BlueSkyMood() {
           className="text-sm text-white/60 hover:bg-white/20 transition-colors flex items-center gap-2 backdrop-blur-sm bg-black/20 px-3 py-1.5 rounded-md"
         >
           <span>About</span>
+        </a>
+        <a
+          href={`https://bsky.app/intent/compose?text=${encodeURIComponent(
+            'See how Bluesky is currently feeling at bskyfeels.com 🚀'
+          )}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sm text-white/60 hover:bg-white/20 transition-colors flex items-center gap-2 backdrop-blur-sm bg-black/20 px-3 py-1.5 rounded-md"
+        >
+          🦋
+          <span>Share</span>
         </a>
       </div>
     </div>
