@@ -107,7 +107,7 @@ export default function BlueSkyMood() {
         </a>
         <a
           href={`https://bsky.app/intent/compose?text=${encodeURIComponent(
-            'See how Bluesky is currently feeling at bskyfeels.com 🚀'
+            'Check how Bluesky is currently feeling at bskyfeels.com 😎'
           )}`}
           target="_blank"
           rel="noopener noreferrer"
